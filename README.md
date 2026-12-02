@@ -26,7 +26,7 @@ Connect the repo in the Cloudflare dashboard (Workers & Pages > Create > Pages),
 | Framework preset | Next.js (Static HTML Export) |
 | Build command | `npm run build` |
 | Build output directory | `out` |
-| Environment variable | `NEXT_PUBLIC_SITE_URL` = `https://your-real-domain` |
+| Environment variable | `NEXT_PUBLIC_SITE_URL` = `https://abdulraufazhar.pages.dev` (or your custom domain) |
 
 `NEXT_PUBLIC_SITE_URL` drives canonical URLs, the sitemap, `robots.txt`, Open Graph and JSON-LD.
 Set it before the first production build, then submit `/sitemap.xml` in Google Search Console.
